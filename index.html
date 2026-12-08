@@ -7,119 +7,176 @@
 <meta name="googlebot" content="noindex, nofollow">
 <title>ADMR 21 — Côte-d'Or | Rejoignez-nous</title>
 <meta name="description" content="ADMR de Côte-d'Or : postulez, devenez bénévole ou découvrez notre service de ménage à domicile.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="fonts/Bricolage.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/recrutement-journee.css">
+<link rel="stylesheet" href="css/accueil.css">
 </head>
-<body class="page-accueil">
+<body class="accueil">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-droite" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.12.9.33 1.77.62 2.6a2 2 0 0 1-.45 2.11L8 9.6a16 16 0 0 0 6 6l1.02-1.02a2 2 0 0 1 2.11-.45c.83.29 1.7.5 2.6.62A2 2 0 0 1 22 16.9z"/></symbol>
+    <symbol id="i-externe" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= BARRE DU HAUT ================= -->
+<header class="barre" id="barre">
+  <a class="marque" href="index.html" aria-label="ADMR de Côte-d'Or — accueil">
+    <svg class="trait" viewBox="60 60 360 470" aria-hidden="true"><path stroke="#2fae5e" stroke-width="16" d="M238 442 C 332 384, 384 232, 332 78 C 268 104, 176 192, 150 322"/><path stroke="#F9B004" stroke-width="16" d="M200 122 L 234 406 M200 122 C 302 158, 348 248, 332 302 C 318 356, 272 392, 234 406"/><path stroke="#F18700" stroke-width="16" d="M95 442 L 148 170 L 174 300 L 286 192 L 252 332 L 128 498"/><path stroke="#0184A5" stroke-width="16" d="M104 456 L 119 342 C 127 316, 176 316, 183 346 C 189 376, 160 410, 128 426 L 242 500"/></svg>
+    <span>ADMR <small>Côte-d'Or</small></span>
+  </a>
+  <a class="btn btn-j" href="recrutement.html">Je postule <svg aria-hidden="true"><use href="#i-droite"/></svg></a>
+</header>
+
 <main>
-  <section class="accueil-hero">
 
-    <!-- ===== Couche de dessins (fond) ===== -->
-    <svg class="deco deco-soleil" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-      <circle cx="50" cy="50" r="18" stroke="currentColor" stroke-width="5"/>
-      <g stroke="currentColor" stroke-width="5" stroke-linecap="round">
-        <line x1="50" y1="8"  x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="92"/>
-        <line x1="8"  y1="50" x2="20" y2="50"/><line x1="80" y1="50" x2="92" y2="50"/>
-        <line x1="21" y1="21" x2="30" y2="30"/><line x1="70" y1="70" x2="79" y2="79"/>
-        <line x1="79" y1="21" x2="70" y2="30"/><line x1="30" y1="70" x2="21" y2="79"/>
-      </g>
-    </svg>
-
-    <svg class="deco deco-etoile1" viewBox="0 0 100 100" aria-hidden="true">
-      <path d="M50 10 C 55 40 60 45 90 50 C 60 55 55 60 50 90 C 45 60 40 55 10 50 C 40 45 45 40 50 10 Z" fill="currentColor"/>
-    </svg>
-
-    <svg class="deco deco-etoile2" viewBox="0 0 100 100" aria-hidden="true">
-      <path d="M50 10 C 55 40 60 45 90 50 C 60 55 55 60 50 90 C 45 60 40 55 10 50 C 40 45 45 40 50 10 Z" fill="currentColor"/>
-    </svg>
-
-    <svg class="deco deco-maison" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-      <path d="M16 50 L50 22 L84 50" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M26 46 V82 H74 V46" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M44 82 V62 H56 V82" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-
-    <svg class="deco deco-coeur" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-      <path d="M50 80 C 16 58 20 30 42 33 C 49 34 50 41 50 44 C 50 41 51 34 58 33 C 80 30 84 58 50 80 Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
-    </svg>
-
-    <svg class="deco deco-points" viewBox="0 0 110 40" aria-hidden="true">
-      <circle cx="16" cy="20" r="6" fill="currentColor"/>
-      <circle cx="55" cy="20" r="6" fill="currentColor"/>
-      <circle cx="94" cy="20" r="6" fill="currentColor"/>
-    </svg>
-
-    <svg class="deco deco-feuille" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-      <path d="M52 86 C 50 62 52 40 58 18" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-      <path d="M53 58 C 40 54 33 44 35 33 C 48 35 55 46 53 58 Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
-      <path d="M55 42 C 66 39 74 30 74 19 C 61 21 54 31 55 42 Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
-    </svg>
-
-    <svg class="deco deco-chemin" viewBox="0 0 300 80" fill="none" aria-hidden="true">
-      <path d="M6 60 C 60 12 110 70 158 40 C 206 12 252 60 294 28" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
-    </svg>
-
-    <svg class="deco deco-squiggle" viewBox="0 0 150 40" fill="none" aria-hidden="true">
-      <path d="M6 22 Q 24 4 42 22 T 78 22 T 114 22 T 144 20" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-    </svg>
-
-    <!-- ===== Contenu ===== -->
-    <div class="hero-inner">
-      <span class="marque-mini">ADMR 21 · Côte-d'Or</span>
-
-      <p class="kicker">Depuis 80 ans à vos côtés <span class="ptcoeur">♡</span></p>
-
-      <h1 class="titre-manu">Bienvenue à l'ADMR<br>de Côte-d'Or</h1>
-
-      <svg class="soulignement" viewBox="0 0 420 30" aria-hidden="true">
-        <path d="M8 18 C 80 6 160 6 214 15 C 268 24 348 24 412 12"/>
-      </svg>
-
-      <p class="intro-accueil">
-        Un emploi qui a du sens, l'envie de donner un peu de votre temps, ou besoin
-        d'un coup de main au quotidien&nbsp;? Choisissez votre chemin ci-dessous.
-      </p>
-
-      <div class="choix-grid">
-        <article class="carte-choix v-vert reveal">
-          <div class="photo-ico"><img src="images/postuler.jpg" alt="Une aide à domicile ADMR et une bénéficiaire refont un lit ensemble"></div>
-          <h2>Je postule</h2>
-          <p>Vous cherchez un emploi stable, humain et proche de chez vous&nbsp;? On vous attend.</p>
-          <a href="recrutement.html" class="btn btn-vert">Postulez ici !</a>
-        </article>
-
-        <article class="carte-choix v-lime reveal">
-          <div class="photo-ico"><img src="images/benevolat.jpg" alt="Groupe de bénévoles et salariés ADMR, bras levés et souriants"></div>
-          <h2>Je deviens bénévole</h2>
-          <p>Donnez du sens à votre temps libre. Quelques heures suffisent pour changer un quotidien.</p>
-          <a href="benevolat.html" class="btn btn-lime">Devenez bénévole</a>
-        </article>
-
-        <article class="carte-choix v-orange reveal">
-          <div class="photo-ico"><img src="images/menage.jpg" alt="Nettoyage d'une surface à domicile, gants de ménage et pots de fleurs"></div>
-          <h2>Le ménage ADMR</h2>
-          <p>Entretien du logement et du linge&nbsp;: un intérieur propre et agréable, sans vous soucier de rien.</p>
-          <a href="https://menage.admr-21.fr" class="btn btn-orange">En savoir plus</a>
-        </article>
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <video autoplay muted loop playsinline preload="auto" poster="images/hero-poster.jpg" aria-hidden="true">
+    <source src="images/hero-video.webm" type="video/webm">
+    <source src="images/hero-video.mp4" type="video/mp4">
+  </video>
+  <div class="voile"></div>
+  <div class="hero-in">
+    <div>
+      <p class="heure-hero fade on">Depuis 80 ans à vos côtés</p>
+      <h1 class="fade on">Bienvenue à l'ADMR
+        <span class="sens">de Côte-d'Or.
+          <svg class="trait draw" viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" stroke="#AFCA11" stroke-width="5" d="M3 19 C 50 8, 120 6, 197 14"/><path pathLength="1" stroke="#F9B004" stroke-width="3" d="M14 26 C 70 17, 140 16, 190 22"/></svg>
+        </span>
+      </h1>
+      <p class="chapo fade on">Un emploi qui a du sens, l'envie de donner un peu de votre temps, ou besoin d'un coup de main au quotidien&nbsp;? Choisissez votre chemin.</p>
+      <div class="actions fade on">
+        <a class="btn btn-j" href="#chemins">Choisir mon chemin <svg aria-hidden="true"><use href="#i-droite"/></svg></a>
+        <a class="btn btn-l" href="#chemins"><span class="rond"><svg aria-hidden="true"><use href="#i-fleche"/></svg></span>Découvrir</a>
       </div>
     </div>
-  </section>
+    <div class="mono-hero" aria-hidden="true">
+      <svg class="trait draw" viewBox="60 60 360 470">
+        <path pathLength="1" stroke="#2fae5e" stroke-width="7" d="M238 442 C 332 384, 384 232, 332 78 C 268 104, 176 192, 150 322"/>
+        <path pathLength="1" stroke="#2fae5e" stroke-width="7" d="M132 354 C 210 282, 330 252, 398 292"/>
+        <path pathLength="1" stroke="#F9B004" stroke-width="7" d="M200 122 L 234 406 M200 122 C 302 158, 348 248, 332 302 C 318 356, 272 392, 234 406"/>
+        <path pathLength="1" stroke="#F18700" stroke-width="7" d="M95 442 L 148 170 L 174 300 L 286 192 L 252 332 L 128 498"/>
+        <path pathLength="1" stroke="#20b4d8" stroke-width="7" d="M104 456 L 119 342 C 127 316, 176 316, 183 346 C 189 376, 160 410, 128 426 L 242 500"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MANIFESTE ================= -->
+<section class="manifeste">
+  <p class="fade">Depuis
+    <span class="n">1945
+      <svg class="trait draw" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" stroke="#AFCA11" stroke-width="3.5" d="M60 6 C 20 4, 4 24, 8 40 C 13 60, 60 68, 96 58 C 122 50, 118 18, 86 8 C 70 3, 50 6, 40 12"/></svg>
+    </span>,
+    l'ADMR aide les habitants de Côte-d'Or à bien vivre chez eux.</p>
+  <div class="sous fade">
+    <span><i style="background:var(--vert)"></i>Aide à domicile</span>
+    <span><i style="background:var(--lime)"></i>Bénévolat</span>
+    <span><i style="background:var(--orange)"></i>Ménage et repassage</span>
+    <span><i style="background:var(--bleu)"></i>Près de chez vous</span>
+  </div>
+</section>
+
+<!-- ================= LES TROIS CHEMINS ================= -->
+<section class="chemins" id="chemins" aria-labelledby="t-chemins">
+  <div class="chemins-tete">
+    <p class="heure mot-heure fade">Et vous&nbsp;?</p>
+    <h2 class="fade" id="t-chemins">Trois façons de nous rejoindre</h2>
+    <p class="fade">Travailler avec nous, donner un peu de temps, ou nous confier votre intérieur&nbsp;: chacun trouve sa place à l'ADMR.</p>
+  </div>
+
+  <div class="chemins-grille">
+    <a class="chemin v1 fade" href="recrutement.html">
+      <figure class="chemin-photo"><img src="images/postuler.jpg" alt="Une aide à domicile ADMR et une bénéficiaire refont un lit ensemble" loading="lazy"></figure>
+      <div class="chemin-corps">
+        <span class="chemin-num" aria-hidden="true">01</span>
+        <p class="chemin-sur">Je cherche un emploi</p>
+        <h3>Je postule</h3>
+        <p>Un emploi stable, humain et proche de chez vous. On vous attend.</p>
+        <ul class="chemin-points">
+          <li>Aide à domicile, auxiliaire de vie</li>
+          <li>Sans diplôme, formé·e en interne</li>
+          <li>22 antennes en Côte-d'Or</li>
+        </ul>
+        <span class="chemin-bouton">Postulez ici <svg aria-hidden="true"><use href="#i-droite"/></svg></span>
+      </div>
+    </a>
+
+    <a class="chemin v2 fade" href="benevolat.html">
+      <figure class="chemin-photo"><img src="images/benevolat.jpg" alt="Groupe de bénévoles et salariés ADMR, bras levés et souriants" loading="lazy"></figure>
+      <div class="chemin-corps">
+        <span class="chemin-num" aria-hidden="true">02</span>
+        <p class="chemin-sur">J'ai un peu de temps</p>
+        <h3>Je deviens bénévole</h3>
+        <p>Donnez du sens à votre temps libre. Quelques heures suffisent pour changer un quotidien.</p>
+        <ul class="chemin-points">
+          <li>Accessible à tous, à votre rythme</li>
+          <li>Accompagné·e et formé·e</li>
+          <li>Près de chez vous</li>
+        </ul>
+        <span class="chemin-bouton">Devenez bénévole <svg aria-hidden="true"><use href="#i-droite"/></svg></span>
+      </div>
+    </a>
+
+    <a class="chemin v3 fade" href="https://menage.admr-21.fr">
+      <figure class="chemin-photo"><img src="images/menage.jpg" alt="Nettoyage d'une surface à domicile, gants de ménage et pots de fleurs" loading="lazy"></figure>
+      <div class="chemin-corps">
+        <span class="chemin-num" aria-hidden="true">03</span>
+        <p class="chemin-sur">J'ai besoin d'un coup de main</p>
+        <h3>Le ménage ADMR</h3>
+        <p>Entretien du logement et du linge&nbsp;: un intérieur propre et agréable, sans vous soucier de rien.</p>
+        <ul class="chemin-points">
+          <li>50&nbsp;% de crédit d'impôt</li>
+          <li>Des intervenantes formées</li>
+          <li>Rappel gratuit et sans engagement</li>
+        </ul>
+        <span class="chemin-bouton">En savoir plus <svg aria-hidden="true"><use href="#i-droite"/></svg></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ================= PRÈS DE CHEZ VOUS ================= -->
+<section class="proche" aria-labelledby="t-proche">
+  <svg class="mono-fond trait" viewBox="60 60 360 470" aria-hidden="true"><path stroke="#AFCA11" stroke-width="7" d="M238 442 C 332 384, 384 232, 332 78 C 268 104, 176 192, 150 322"/><path stroke="#F9B004" stroke-width="7" d="M200 122 L 234 406 M200 122 C 302 158, 348 248, 332 302 C 318 356, 272 392, 234 406"/><path stroke="#F18700" stroke-width="7" d="M95 442 L 148 170 L 174 300 L 286 192 L 252 332 L 128 498"/><path stroke="#20b4d8" stroke-width="7" d="M104 456 L 119 342 C 127 316, 176 316, 183 346 C 189 376, 160 410, 128 426 L 242 500"/></svg>
+  <div class="proche-in">
+    <div class="proche-txt">
+      <p class="proche-sur fade">Partout en Côte-d'Or</p>
+      <h2 class="fade" id="t-proche">Une antenne <em>près de chez vous.</em></h2>
+      <p class="fade">Des villages du Châtillonnais à la métropole dijonnaise, nos équipes interviennent sur tout le département. Trouvez l'antenne la plus proche ou appelez notre accueil.</p>
+      <div class="proche-actions fade">
+        <a class="btn btn-j" href="https://carte.admr-21.fr" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Trouver mon antenne</a>
+        <a class="btn btn-contour" href="tel:+33380514751"><svg aria-hidden="true"><use href="#i-tel"/></svg>03 80 51 47 51</a>
+      </div>
+    </div>
+    <div class="proche-chiffres">
+      <div class="fade"><b>800</b><span>salariés au service des habitants</span></div>
+      <div class="fade"><b>215</b><span>bénévoles engagés dans les communes</span></div>
+      <div class="fade"><b>22</b><span>antennes réparties dans tout le département</span></div>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer class="footer-social">
-  <p class="fs-suivez">Suivez l'ADMR de Côte-d'Or</p>
-  <div class="fs-icons">
+<!-- ================= PIED DE PAGE ================= -->
+<footer class="pied">
+  <p class="suivez">Suivez l'ADMR de Côte-d'Or</p>
+  <div class="reseaux">
     <a href="https://www.facebook.com/fdadmr21/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
     <a href="https://www.instagram.com/fdadmr21/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.3-8.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
     <a href="https://fr.linkedin.com/company/f%C3%A9d%C3%A9ration-admr-c%C3%B4te-d-or" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm6 0h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9V9z"/></svg></a>
     <a href="https://www.youtube.com/@admrcotedor21" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.6-.5-5.3a2.8 2.8 0 0 0-2-2C18.7 4.2 12 4.2 12 4.2s-6.7 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.4 1 12 1 12s0 3.6.5 5.3a2.8 2.8 0 0 0 2 2c1.8.5 8.5.5 8.5.5s6.7 0 8.5-.5a2.8 2.8 0 0 0 2-2C23 15.6 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
     <a href="https://www.tiktok.com/@fdadmr21" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.9v2.5c-1.2.1-2.4-.2-3.5-.9v5.6c0 3.4-2.5 5.9-5.8 5.9a5.7 5.7 0 0 1-5.7-5.7 5.7 5.7 0 0 1 6.6-5.6v2.6c-.4-.1-.9-.2-1.3-.2-1.6 0-2.9 1.3-2.9 3 0 1.6 1.2 2.9 2.8 2.9 1.7 0 3-1.3 3-3V3h3.3z"/></svg></a>
   </div>
-  <p class="fs-legal">© 2026 ADMR de Côte-d'Or · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="gestion-cookies.html">Gestion des cookies</a></p>
+  <p>© 2026 ADMR de Côte-d'Or · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="gestion-cookies.html">Gestion des cookies</a></p>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/recrutement-journee.js"></script>
 </body>
 </html>
